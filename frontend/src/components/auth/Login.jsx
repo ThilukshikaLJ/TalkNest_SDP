@@ -1,15 +1,39 @@
+import { useAuth } from '../../context/AuthContext';
 import React, { useState } from 'react';
 
 function Login() {
+   const { login } = useAuth();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [message, setMessage] = useState('');
 
   const handleSubmit = async (e) => {
-    e.preventDefault();
-    setMessage('✅ Login successful! (Will connect to Django soon)');
-    console.log('Login:', { email, password });
-  };
+  e.preventDefault();
+  
+  try {
+    const response = await fetch('http://localhost:8000/api/auth/login/', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ email, password }),
+    });
+    
+    const data = await response.json();
+    
+    if (data.success) {
+      login(data.user);
+      setMessage(`✅ ${data.message} Welcome ${data.user.name}!`);
+      console.log('User data:', data.user);
+      // TODO: Store user in state/context for dashboard
+    } else {
+      setMessage(`❌ ${data.message}`);
+    }
+  } catch (error) {
+    setMessage('❌ Server error. Please try again.');
+    console.error('Login error:', error);
+  }
+};
 
   return (
     <div style={styles.container}>
