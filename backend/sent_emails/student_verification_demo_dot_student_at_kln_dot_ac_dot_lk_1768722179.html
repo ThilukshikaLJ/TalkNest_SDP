@@ -1,0 +1,89 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>🎓 Verify Your TalkNest Student Account</title>
+        <style>
+            * { margin: 0; padding: 0; box-sizing: border-box; }
+            body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; background: #f5f7fa; }
+            .container { max-width: 600px; margin: 0 auto; background: white; }
+            .header { background: linear-gradient(135deg, #2c3e50, #3498db); color: white; padding: 30px 20px; text-align: center; }
+            .header h1 { font-size: 28px; margin-bottom: 10px; }
+            .header p { opacity: 0.9; font-size: 16px; }
+            .content { padding: 40px 30px; }
+            .greeting { font-size: 20px; color: #2c3e50; margin-bottom: 20px; }
+            .message { color: #555; margin-bottom: 30px; font-size: 16px; }
+            .button-container { text-align: center; margin: 30px 0; }
+            .button { display: inline-block; padding: 14px 32px; background: linear-gradient(135deg, #3498db, #2ecc71); 
+                      color: white; text-decoration: none; border-radius: 8px; font-size: 16px; font-weight: bold;
+                      box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3); transition: transform 0.3s; }
+            .button:hover { transform: translateY(-2px); }
+            .verification-link { background: #f8f9fa; padding: 15px; border-radius: 5px; border-left: 4px solid #3498db;
+                                 margin: 20px 0; font-family: monospace; word-break: break-all; }
+            .footer { background: #f8f9fa; padding: 25px; text-align: center; color: #666; font-size: 14px;
+                       border-top: 1px solid #e9ecef; }
+            .university-logo { color: #2c3e50; font-weight: bold; font-size: 16px; margin-bottom: 10px; }
+            .steps { background: #e8f4fc; padding: 20px; border-radius: 8px; margin: 25px 0; }
+            .step { display: flex; align-items: center; margin-bottom: 15px; }
+            .step-number { width: 30px; height: 30px; background: #3498db; color: white; border-radius: 50%; 
+                           display: flex; align-items: center; justify-content: center; margin-right: 15px; }
+            .note { background: #fff3cd; border: 1px solid #ffeaa7; padding: 15px; border-radius: 5px; margin: 20px 0; color: #856404; }
+            @media (max-width: 600px) { .content { padding: 25px 20px; } .header { padding: 25px 15px; } }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">
+                <h1>🏫 TalkNest</h1>
+                <p>English Fluency Platform - University of Kelaniya</p>
+            </div>
+            
+            <div class="content">
+                <div class="greeting">Hello <strong>Demo</strong>!</div>
+                
+                <div class='message'>Thank you for registering as a student. Complete your registration by verifying your email address.</div>
+                
+                <div class='steps'>
+                    <div class='step'>
+                        <div class='step-number'>1</div>
+                        <div>You registered with email: <strong>demo.student@kln.ac.lk</strong></div>
+                    </div>
+                    <div class='step'>
+                        <div class='step-number'>2</div>
+                        <div>Click verify button to complete registration</div>
+                    </div>
+                    <div class='step'>
+                        <div class='step-number'>3</div>
+                        <div>Start using TalkNest for English practice</div>
+                    </div>
+                </div>
+                
+                <div class='note'><strong>Note for Students:</strong> Use your university email for full access to all features.</div>
+                
+                <div class="button-container">
+                    <a href="http://localhost:8000/api/auth/verify-email/Rx18_bmIy7cBTRsK2OxnJJeKu6iUdV4VE3nG8nOAW3Y/" class="button">
+                        Verify Student Account
+                    </a>
+                </div>
+                
+                <p style='text-align: center; color: #666; margin: 15px 0;'>Or copy and paste this link:</p>
+                <div class="verification-link">http://localhost:8000/api/auth/verify-email/Rx18_bmIy7cBTRsK2OxnJJeKu6iUdV4VE3nG8nOAW3Y/</div>
+                
+                <p style='color: #888; font-size: 14px; text-align: center;'>
+                    This verification link expires in <strong>24 hours</strong>.
+                </p>
+            </div>
+            
+            <div class="footer">
+                <div class="university-logo">University of Kelaniya</div>
+                <p>Software Development Project - INTEG31356</p>
+                <p style='font-size: 12px; color: #999; margin-top: 10px;'>
+                    This is a demo email. In production, this would be sent via SMTP.
+                </p>
+            </div>
+        </div>
+    </body>
+    </html>
+    

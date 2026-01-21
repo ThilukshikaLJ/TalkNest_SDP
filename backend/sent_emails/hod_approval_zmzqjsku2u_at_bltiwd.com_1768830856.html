@@ -1,0 +1,52 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <style>
+            body { font-family: Arial, sans-serif; }
+            .container { max-width: 700px; margin: 0 auto; padding: 20px; }
+            .header { background: #2c3e50; color: white; padding: 20px; text-align: center; }
+            .content { padding: 30px; background: #f8f9fa; }
+            .instructor-info { background: white; padding: 20px; border-radius: 8px; border: 1px solid #ddd; margin: 20px 0; }
+            .action-buttons { display: flex; gap: 15px; margin: 30px 0; justify-content: center; }
+            .btn { padding: 12px 30px; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; text-decoration: none; display: inline-block; }
+            .btn-approve { background: #27ae60; color: white; }
+            .btn-reject { background: #e74c3c; color: white; }
+            .manual-link { background: #f8f9fa; padding: 15px; border-radius: 5px; margin: 20px 0; font-family: monospace; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">
+                <h2>TalkNest - Instructor Approval Required</h2>
+            </div>
+            <div class="content">
+                <h3>New Instructor Registration</h3>
+                <p>A lecturer has requested access to TalkNest platform:</p>
+                
+                <div class="instructor-info">
+                    <h4>Instructor Details:</h4>
+                    <table style="width: 100%; border-collapse: collapse;">
+                        <tr><td style="padding: 10px; border-bottom: 1px solid #eee;"><strong>Name:</strong></td><td style="padding: 10px; border-bottom: 1px solid #eee;">john wheeler</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid #eee;"><strong>Email:</strong></td><td style="padding: 10px; border-bottom: 1px solid #eee;">zmzqjsku2u@bltiwd.com</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid #eee;"><strong>Department:</strong></td><td style="padding: 10px; border-bottom: 1px solid #eee;">IM</td></tr>
+                        <tr><td style="padding: 10px;"><strong>Registered:</strong></td><td style="padding: 10px;">2026-01-19 13:54</td></tr>
+                    </table>
+                </div>
+                
+                <div class="action-buttons">
+                    <a href="http://localhost:8000/api/auth/approve-instructor/ufObEgvVawLyxU9anid7_1t8ByWBoZ7g8SyebHhzmjk/?action=approve" class="btn btn-approve">✅ Approve Instructor</a>
+                    <a href="http://localhost:8000/api/auth/approve-instructor/ufObEgvVawLyxU9anid7_1t8ByWBoZ7g8SyebHhzmjk/?action=reject" class="btn btn-reject">❌ Reject Application</a>
+                </div>
+                
+                <p>Or use this manual link:</p>
+                <div class="manual-link">http://localhost:8000/api/auth/approve-instructor/ufObEgvVawLyxU9anid7_1t8ByWBoZ7g8SyebHhzmjk/</div>
+                
+                <p style="color: #666; font-size: 14px;">
+                    <strong>Note:</strong> Approval gives access to create sessions, manage students, and track progress.
+                </p>
+            </div>
+        </div>
+    </body>
+    </html>
+    

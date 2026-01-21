@@ -42,6 +42,8 @@ INSTALLED_APPS = [
     'accounts',   
 ]
 
+AUTH_USER_MODEL = 'accounts.CustomUser' # use the data in models(student /instructor detail)
+
 MIDDLEWARE = [
     'corsheaders.middleware.CorsMiddleware',  
     'django.middleware.security.SecurityMiddleware',
